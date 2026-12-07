@@ -1,0 +1,8 @@
+TrendMark prediction ledger — weekly anchor
+format: trendmark-ledger/v1
+issueWeek: 2026-W47
+issuedAt: 2026-11-16T00:10:01.867399Z
+predictions: 93
+firstPrevHash: 1f7c70f62cb24020523a20c76ebeef37b9798b6ec31bca2639cf2c0507ab3293
+tipHash: 3e2b2711aa8759541adf035d8ed683085a69ed24370eb1f7d67dd033e1a90096
+verify: https://trendmark.app/ledger
