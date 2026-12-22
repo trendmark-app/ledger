@@ -1,0 +1,9 @@
+TrendMark citation cards — weekly anchor
+format: trendmark-cite/v1
+week: 2026-W48
+cards: 1
+digest: 7947cd4902794a91664f1ee768e8f4a102342cedcd7229acbaa62c4997293e52
+digestOf: sha256 of the lines below, each "<sha256 of frozen card JSON> <kind> <key>" plus a newline
+verify: https://trendmark.app/api/public/cite/weeks/2026-W48
+
+eb8f351ddf0497486c6fa12b727210a67fbd5384ab2d79873ca80d6b4375bc86 tool_signal stepfun.openrouter-tokens
